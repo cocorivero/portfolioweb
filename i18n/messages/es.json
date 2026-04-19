@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "about": "Acerca",
+    "projects": "Proyectos",
+    "techStack": "Tecnologías",
+    "contact": "Contacto",
+    "hireMe": "Contrátame"
+  },
+  "hero": {
+    "badge": "Arquitecto de Inteligencia & Desarrollador Senior",
+    "title1": "Construyendo el",
+    "titleHighlight": "Futuro",
+    "title2": "con IA",
+    "description": "Curando arquitecturas neuronales e interfaces de alto rendimiento para definir la próxima generación de experiencias digitales.",
+    "viewProjects": "Ver Proyectos",
+    "techSpecs": "Especificaciones Técnicas"
+  },
+  "about": {
+    "badge": "Filosofía",
+    "title": "El Arte de los Espacios Latentes.",
+    "description": "No solo escribo código; diseño sistemas que piensan. Mi enfoque cierra la brecha entre la capacidad pura del aprendizaje automático y la interacción humana intuitiva. Cada proyecto es una exploración curada de cómo la IA puede amplificar la creatividad humana.",
+    "modelAccuracy": "Precisión del Modelo",
+    "deployments": "Despliegues",
+    "neuralCore": "Núcleo Neural",
+    "activeSession": "Sesión Activa"
+  },
+  "projects": {
+    "badge": "Portafolio",
+    "title": "Proyectos Seleccionados",
+    "browseArchive": "Ver Archivo Completo",
+    "explore": "Explorar",
+    "items": {
+      "predictive": {
+        "title": "Motor de Análisis Predictivo",
+        "description": "Análisis de sentimiento de mercado en tiempo real usando modelos transformer multicapa."
+      },
+      "generative": {
+        "title": "Framework de UI Generativa",
+        "description": "Sistema de diseño adaptativo que evoluciona según los patrones de interacción y preferencias del usuario."
+      },
+      "vector": {
+        "title": "Infraestructura de Búsqueda Vectorial",
+        "description": "Base de datos vectorial de ultra baja latencia para búsqueda semántica a escala empresarial."
+      }
+    }
+  },
+  "techStack": {
+    "title": "Núcleo Tecnológico",
+    "subtitle": "La base de mi arquitectura inteligente",
+    "frontend": "Frontend",
+    "aiTools": "Herramientas IA",
+    "deployment": "Despliegue",
+    "items": {
+      "react": "React / Next.js",
+      "tailwind": "Tailwind CSS",
+      "framer": "Framer Motion",
+      "stitch": "Stitch (UI Agéntica)",
+      "antigravity": "Antigravity (Automatización)",
+      "claude": "Claude Code (Lógica)",
+      "vercel": "Vercel Edge",
+      "supabase": "Supabase DB",
+      "github": "GitHub Actions"
+    }
+  },
+  "execution": {
+    "title": "Ciclo de Ejecución",
+    "design": {
+      "title": "Diseño (Stitch)",
+      "description": "Creando blueprints de interfaces neurales de alta fidelidad."
+    },
+    "dev": {
+      "title": "Dev (Antigravity)",
+      "description": "Diseñado para escala vertical y ejecución sin latencia."
+    },
+    "refine": {
+      "title": "Refinar (Claude Code)",
+      "description": "Optimización continua a través de revisión inteligente."
+    }
+  },
+  "buildWithAI": {
+    "badge": "Próximamente",
+    "title": "Construye con Inteligencia AI",
+    "description": "Estoy curando una colección de tutoriales de alta fidelidad sobre cómo aprovechar la IA agéntica para arquitecturas web modernas. Suscríbete para obtener acceso anticipado y únete al círculo élite de arquitectos de inteligencia.",
+    "placeholder": "Ingresa tu email",
+    "button": "Únete a la Lista"
+  },
+  "trajectory": {
+    "title": "Trayectoria",
+    "items": {
+      "principal": {
+        "period": "2023 — Presente",
+        "title": "Arquitecto Principal de IA",
+        "description": "Liderando la integración de sistemas LLM agénticos en aplicaciones empresariales de nivel productivo, enfocado en ciclos de toma de decisiones autónomas y optimización de inferencia en tiempo real."
+      },
+      "senior": {
+        "period": "2021 — 2023",
+        "title": "Desarrollador Fullstack Senior",
+        "description": "Diseñé aplicaciones React escalables para fintech y startups SaaS de alto crecimiento. Lideré la transición a arquitecturas micro-frontend."
+      },
+      "designer": {
+        "period": "2019 — 2021",
+        "title": "Diseñador UI/UX e Ingeniero",
+        "description": "Enfocado en la intersección del diseño de movimiento estético y la viabilidad técnica en empresas respaldadas por MIT y Stanford."
+      }
+    }
+  },
+  "contact": {
+    "title": "Conectemos.",
+    "description": "Actualmente abierto a colaboraciones de investigación y oportunidades arquitectónicas de nivel senior.",
+    "nameLabel": "Nombre Completo",
+    "namePlaceholder": "Juan Pérez",
+    "emailLabel": "Correo Electrónico",
+    "emailPlaceholder": "hola@curator.ai",
+    "messageLabel": "Tu Mensaje",
+    "messagePlaceholder": "Describe brevemente tu proyecto o consulta...",
+    "button": "Iniciar Contacto"
+  },
+  "footer": {
+    "copyright": "© 2024 Portafolio Editorial de Desarrollador. Construido con IA."
+  },
+  "theme": {
+    "light": "Claro",
+    "dark": "Oscuro",
+    "system": "Sistema"
+  }
+}

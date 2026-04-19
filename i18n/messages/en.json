@@ -1,0 +1,126 @@
+{
+  "nav": {
+    "about": "About",
+    "projects": "Projects",
+    "techStack": "Tech Stack",
+    "contact": "Contact",
+    "hireMe": "Hire Me"
+  },
+  "hero": {
+    "badge": "Intelligence Architect & Senior Developer",
+    "title1": "Building the",
+    "titleHighlight": "Future",
+    "title2": "with AI",
+    "description": "Curating neural architectures and high-performance interfaces to define the next generation of digital experiences.",
+    "viewProjects": "View Projects",
+    "techSpecs": "Technical Specs"
+  },
+  "about": {
+    "badge": "Philosophy",
+    "title": "The Art of Latent Spaces.",
+    "description": "I don't just write code; I engineer systems that think. My approach bridges the gap between raw machine learning capability and intuitive human interaction. Every project is a curated exploration into how AI can amplify human creativity.",
+    "modelAccuracy": "Model Accuracy",
+    "deployments": "Deployments",
+    "neuralCore": "Neural Core",
+    "activeSession": "Active Session"
+  },
+  "projects": {
+    "badge": "Portfolio",
+    "title": "Selected Projects",
+    "browseArchive": "Browse Full Archive",
+    "explore": "Explore",
+    "items": {
+      "predictive": {
+        "title": "Predictive Analytics Engine",
+        "description": "Real-time market sentiment analysis using multi-layered transformer models."
+      },
+      "generative": {
+        "title": "Generative UI Framework",
+        "description": "Adaptive design system that evolves based on user interaction patterns and preferences."
+      },
+      "vector": {
+        "title": "Vector Search Infrastructure",
+        "description": "Ultra-low latency vector database for semantic search at enterprise scale."
+      }
+    }
+  },
+  "techStack": {
+    "title": "Technological Core",
+    "subtitle": "The foundation of my intelligent architecture",
+    "frontend": "Frontend",
+    "aiTools": "AI Tools",
+    "deployment": "Deployment",
+    "items": {
+      "react": "React / Next.js",
+      "tailwind": "Tailwind CSS",
+      "framer": "Framer Motion",
+      "stitch": "Stitch (Agentic UI)",
+      "antigravity": "Antigravity (Automation)",
+      "claude": "Claude Code (Logic)",
+      "vercel": "Vercel Edge",
+      "supabase": "Supabase DB",
+      "github": "GitHub Actions"
+    }
+  },
+  "execution": {
+    "title": "Execution Cycle",
+    "design": {
+      "title": "Design (Stitch)",
+      "description": "Crafting high-fidelity neural interface blueprints."
+    },
+    "dev": {
+      "title": "Dev (Antigravity)",
+      "description": "Engineered for vertical scale and zero-latency execution."
+    },
+    "refine": {
+      "title": "Refine (Claude Code)",
+      "description": "Continuous optimization through intelligent peer review."
+    }
+  },
+  "buildWithAI": {
+    "badge": "Coming Soon",
+    "title": "Build with AI Intelligence",
+    "description": "I'm curating a collection of high-fidelity tutorials on leveraging agentic AI for modern web architectures. Subscribe to get early access and join the elite circle of intelligence architects.",
+    "placeholder": "Enter email address",
+    "button": "Join Waitlist"
+  },
+  "trajectory": {
+    "title": "Trajectory",
+    "items": {
+      "principal": {
+        "period": "2023 — Present",
+        "title": "Principal AI Architect",
+        "description": "Leading the integration of agentic LLM systems into production-level enterprise applications, focusing on autonomous decision-making loops and real-time inference optimization."
+      },
+      "senior": {
+        "period": "2021 — 2023",
+        "title": "Senior Fullstack Developer",
+        "description": "Engineered scalable React applications for fintech and high-growth SaaS startups. Spearheaded the transition to micro-frontend architectures."
+      },
+      "designer": {
+        "period": "2019 — 2021",
+        "title": "UI/UX Designer & Engineer",
+        "description": "Focused on the intersection of aesthetic motion design and technical feasibility at MIT and Stanford-backed ventures."
+      }
+    }
+  },
+  "contact": {
+    "title": "Let's Connect.",
+    "description": "Currently open to research collaborations and senior-level architectural opportunities.",
+    "nameLabel": "Full Name",
+    "namePlaceholder": "John Doe",
+    "emailLabel": "Email Address",
+    "emailPlaceholder": "hello@curator.ai",
+    "messageLabel": "Your Message",
+    "messagePlaceholder": "Briefly describe your project or inquiry...",
+    "button": "Initialize Contact"
+  },
+  "footer": {
+    "copyright": "© 2024 The Editorial Developer Portfolio. Built with AI."
+  },
+  "theme": {
+    "light": "Light",
+    "dark": "Dark",
+    "system": "System"
+  }
+}
