@@ -1,10 +1,10 @@
-"use client"
+"use client";
 
-import { motion } from "framer-motion"
-import { useInView } from "framer-motion"
-import { useRef } from "react"
-import { TrendingUp, Sparkles, Database, ExternalLink, ArrowRight } from "lucide-react"
-import { useLocale } from "@/i18n/locale-context"
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
+import { ShoppingCart, LineChart, Hammer, ExternalLink, ArrowRight } from "lucide-react";
+import { useLocale } from "@/i18n/locale-context";
 
 const colorClasses = {
   primary: {
@@ -28,40 +28,43 @@ const colorClasses = {
     tagText: "text-tertiary",
     hoverBorder: "hover:border-tertiary/40",
   },
-}
+};
 
 export function ProjectsSection() {
-  const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
-  const { t } = useLocale()
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const { t } = useLocale();
 
   const projects = [
     {
-      icon: TrendingUp,
-      title: t.projects.items.predictive.title,
-      description: t.projects.items.predictive.description,
-      tags: ["PyTorch", "FastAPI"],
+      icon: ShoppingCart,
+      title: t.projects.items.mkHavana.title,
+      description: t.projects.items.mkHavana.description,
+      tags: t.projects.items.mkHavana.technologies,
       color: "primary" as const,
-      link: "#",
+      link: t.projects.items.mkHavana.demo,
+      repo: t.projects.items.mkHavana.repository,
     },
     {
-      icon: Sparkles,
-      title: t.projects.items.generative.title,
-      description: t.projects.items.generative.description,
-      tags: ["React", "WebGPU"],
+      icon: LineChart,
+      title: t.projects.items.vrplotLib.title,
+      description: t.projects.items.vrplotLib.description,
+      tags: t.projects.items.vrplotLib.technologies,
       color: "secondary" as const,
-      link: "#",
+      link: t.projects.items.vrplotLib.repository,
+      repo: t.projects.items.vrplotLib.repository,
       offset: true,
     },
     {
-      icon: Database,
-      title: t.projects.items.vector.title,
-      description: t.projects.items.vector.description,
-      tags: ["Rust", "K8s"],
+      icon: Hammer,
+      title: t.projects.items.flLaminanteFloor.title,
+      description: t.projects.items.flLaminanteFloor.description,
+      tags: t.projects.items.flLaminanteFloor.technologies,
       color: "tertiary" as const,
-      link: "#",
+      link: t.projects.items.flLaminanteFloor.demo,
+      repo: t.projects.items.flLaminanteFloor.repository,
     },
-  ]
+  ];
 
   return (
     <section className="py-32" id="projects" ref={ref}>
@@ -76,16 +79,15 @@ export function ProjectsSection() {
             <p className="text-primary-container uppercase tracking-[0.4em] text-xs font-bold mb-4">
               {t.projects.badge}
             </p>
-            <h2 className="font-headline text-5xl md:text-6xl font-black text-on-surface">
-              {t.projects.title}
-            </h2>
+            <h2 className="font-headline text-5xl md:text-6xl font-black text-on-surface">{t.projects.title}</h2>
           </motion.div>
 
           <motion.a
             initial={{ opacity: 0, y: 30 }}
             animate={isInView ? { opacity: 1, y: 0 } : {}}
             transition={{ duration: 0.6, delay: 0.1 }}
-            href="#"
+            href="https://github.com/cocorivero"
+            target="_blank"
             className="text-secondary-container font-bold flex items-center gap-2 group"
           >
             {t.projects.browseArchive}
@@ -95,14 +97,14 @@ export function ProjectsSection() {
 
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
           {projects.map((project, index) => {
-            const colors = colorClasses[project.color]
+            const colors = colorClasses[project.color];
             return (
               <motion.div
                 key={project.title}
                 initial={{ opacity: 0, y: 50 }}
                 animate={isInView ? { opacity: 1, y: 0 } : {}}
                 transition={{ duration: 0.6, delay: 0.1 * (index + 1) }}
-                className={`glass-card p-8 rounded-xl border border-outline-variant/10 ${colors.hoverBorder} transition-all group flex flex-col justify-between h-[500px] ${project.offset ? "lg:mt-12" : ""}`}
+                className={`glass-card p-8 rounded-xl border border-outline-variant/10 ${colors.hoverBorder} transition-all group flex flex-col justify-between h-125 ${project.offset ? "lg:mt-12" : ""}`}
               >
                 <div>
                   <div
@@ -111,13 +113,9 @@ export function ProjectsSection() {
                     <project.icon className={`w-8 h-8 ${colors.iconColor} group-hover:text-white transition-colors`} />
                   </div>
 
-                  <h3 className="font-headline text-2xl font-bold text-on-surface mb-4">
-                    {project.title}
-                  </h3>
+                  <h3 className="font-headline text-2xl font-bold text-on-surface mb-4">{project.title}</h3>
 
-                  <p className="text-on-surface-variant font-light mb-6">
-                    {project.description}
-                  </p>
+                  <p className="text-on-surface-variant font-light mb-6">{project.description}</p>
                 </div>
 
                 <div className="space-y-6">
@@ -134,6 +132,8 @@ export function ProjectsSection() {
 
                   <a
                     href={project.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
                     className="text-on-surface text-sm font-bold flex items-center gap-2 uppercase tracking-widest group/link"
                   >
                     {t.projects.explore}
@@ -141,10 +141,10 @@ export function ProjectsSection() {
                   </a>
                 </div>
               </motion.div>
-            )
+            );
           })}
         </div>
       </div>
     </section>
-  )
+  );
 }

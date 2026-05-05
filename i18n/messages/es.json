@@ -3,8 +3,8 @@
     "about": "Acerca",
     "projects": "Proyectos",
     "techStack": "Tecnologías",
-    "contact": "Contacto",
-    "hireMe": "Contrátame"
+    "hireMe": "Contrátame",
+    "trajectory": "Trayectoria"
   },
   "hero": {
     "badge": "Arquitecto de Inteligencia & Desarrollador Senior",
@@ -17,8 +17,12 @@
   },
   "about": {
     "badge": "Filosofía",
-    "title": "El Arte de los Espacios Latentes.",
-    "description": "No solo escribo código; diseño sistemas que piensan. Mi enfoque cierra la brecha entre la capacidad pura del aprendizaje automático y la interacción humana intuitiva. Cada proyecto es una exploración curada de cómo la IA puede amplificar la creatividad humana.",
+    "title": "Desarrollo Frontend con Enfoque en Calidad",
+    "description": "Me enfoco en desarrollar aplicaciones web responsivas y mantenibles utilizando React y Next.js, asegurando la calidad mediante pruebas manuales y automatizadas. Mi enfoque combina desarrollo frontend con prácticas de QA para entregar soluciones confiables y centradas en el usuario. Trabajo en estrecha colaboración con equipos para transformar requerimientos en código limpio y eficiente, mejorando continuamente la calidad del producto a través de pruebas, debugging e iteración.",
+    "locationLabel": "Ubicación",
+    "emailLabel": "Correo",
+    "phoneLabel": "Teléfono",
+    "languagesLabel": "Idiomas",
     "modelAccuracy": "Precisión del Modelo",
     "deployments": "Despliegues",
     "neuralCore": "Núcleo Neural",
@@ -27,20 +31,34 @@
   "projects": {
     "badge": "Portafolio",
     "title": "Proyectos Seleccionados",
-    "browseArchive": "Ver Archivo Completo",
+    "browseArchive": "Ver Repositorio Completo",
     "explore": "Explorar",
     "items": {
-      "predictive": {
-        "title": "Motor de Análisis Predictivo",
-        "description": "Análisis de sentimiento de mercado en tiempo real usando modelos transformer multicapa."
+      "mkHavana": {
+        "title": "MK Havana",
+        "description": "Aplicación de e-commerce desarrollada con React para la venta de perfumes. Incluye interfaz responsiva, navegación optimizada y enfoque en experiencia de usuario. Proyecto desarrollado de forma independiente, cubriendo desde el diseño hasta la implementación.",
+        "technologies": ["React", "JavaScript"],
+        "repository": "https://github.com/cocorivero/mk-havana",
+        "demo": "https://mk-havana.vercel.app/",
+        "status": "Completado",
+        "type": "Personal"
       },
-      "generative": {
-        "title": "Framework de UI Generativa",
-        "description": "Sistema de diseño adaptativo que evoluciona según los patrones de interacción y preferencias del usuario."
+      "vrplotLib": {
+        "title": "VRPlot Lib",
+        "description": "Librería en Python para la visualización de soluciones de Problemas de Ruteo de Vehículos (VRP). Permite representar resultados mediante gráficos 2D y visualizaciones espaciales, facilitando el análisis de algoritmos de optimización.",
+        "technologies": ["Python", "Matplotlib"],
+        "repository": "https://github.com/cocorivero/vrplot-lib",
+        "status": "Completado",
+        "type": "Académico"
       },
-      "vector": {
-        "title": "Infraestructura de Búsqueda Vectorial",
-        "description": "Base de datos vectorial de ultra baja latencia para búsqueda semántica a escala empresarial."
+      "flLaminanteFloor": {
+        "title": "FL Laminante Floor",
+        "description": "Sitio web tipo portafolio desarrollado con React para un profesional independiente, donde se presentan proyectos realizados, servicios ofrecidos e información de contacto. Enfocado en diseño responsivo y accesibilidad.",
+        "technologies": ["React", "JavaScript", "CSS"],
+        "repository": "https://github.com/cocorivero/fl-laminante-floor",
+        "demo": "https://fllaminantefloor.vercel.app",
+        "status": "En desarrollo",
+        "type": "Personal"
       }
     }
   },
@@ -48,6 +66,8 @@
     "title": "Núcleo Tecnológico",
     "subtitle": "La base de mi arquitectura inteligente",
     "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Herramientas",
     "aiTools": "Herramientas IA",
     "deployment": "Despliegue",
     "items": {
@@ -66,15 +86,15 @@
     "title": "Ciclo de Ejecución",
     "design": {
       "title": "Diseño (Stitch)",
-      "description": "Creando blueprints de interfaces neurales de alta fidelidad."
+      "description": "Diseño de interfaces y experiencia de usuario."
     },
     "dev": {
-      "title": "Dev (Antigravity)",
-      "description": "Diseñado para escala vertical y ejecución sin latencia."
+      "title": "Desarrollo (v0 by Vercel)",
+      "description": "Construcción de interfaces con apoyo de IA."
     },
     "refine": {
-      "title": "Refinar (Claude Code)",
-      "description": "Optimización continua a través de revisión inteligente."
+      "title": "Refinar (VSCode + Copilot)",
+      "description": "Mejora y optimización del código."
     }
   },
   "buildWithAI": {
@@ -105,18 +125,18 @@
     }
   },
   "contact": {
-    "title": "Conectemos.",
-    "description": "Actualmente abierto a colaboraciones de investigación y oportunidades arquitectónicas de nivel senior.",
+    "title": "Conectemos",
+    "description": "Actualmente abierto a oportunidades como Desarrollador Frontend y QA, así como a colaborar en proyectos donde pueda seguir creciendo profesionalmente.",
     "nameLabel": "Nombre Completo",
     "namePlaceholder": "Juan Pérez",
     "emailLabel": "Correo Electrónico",
-    "emailPlaceholder": "hola@curator.ai",
+    "emailPlaceholder": "hola@gmail.com",
     "messageLabel": "Tu Mensaje",
     "messagePlaceholder": "Describe brevemente tu proyecto o consulta...",
     "button": "Iniciar Contacto"
   },
   "footer": {
-    "copyright": "© 2024 Portafolio Editorial de Desarrollador. Construido con IA."
+    "copyright": "© {year} Andy Rivero Martin. Creado con código e IA."
   },
   "theme": {
     "light": "Claro",

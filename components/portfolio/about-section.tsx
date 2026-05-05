@@ -1,15 +1,17 @@
-"use client"
+"use client";
 
-import { motion } from "framer-motion"
-import { useInView } from "framer-motion"
-import { useRef } from "react"
-import { Cpu } from "lucide-react"
-import { useLocale } from "@/i18n/locale-context"
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
+import { Cpu } from "lucide-react";
+import { useLocale } from "@/i18n/locale-context";
+import { profile } from "@/content/profile";
 
 export function AboutSection() {
-  const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
-  const { t } = useLocale()
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const { locale, t } = useLocale();
+  const profileData = profile[locale];
 
   return (
     <section className="py-32 bg-surface-container-lowest" id="about" ref={ref}>
@@ -31,28 +33,46 @@ export function AboutSection() {
               {t.about.title}
             </h2>
 
-            <p className="text-on-surface-variant text-lg leading-relaxed">
-              {t.about.description}
-            </p>
+            <p className="text-on-surface-variant text-lg leading-relaxed">{t.about.description}</p>
 
-            <div className="grid grid-cols-2 gap-8 pt-4">
-              <div>
-                <div className="text-3xl font-black text-secondary-container mb-1">
-                  98%
+            <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 pt-8">
+              <div className="space-y-2">
+                <div className="text-[10px] uppercase tracking-widest font-bold text-outline">
+                  {t.about.locationLabel}
                 </div>
-                <div className="text-xs uppercase tracking-tighter font-bold text-outline">
-                  {t.about.modelAccuracy}
-                </div>
+                <div className="font-medium text-secondary">{profileData.location}</div>
               </div>
-              <div>
-                <div className="text-3xl font-black text-primary-container mb-1">
-                  12+
+
+              <div className="space-y-2">
+                <div className="text-[10px] uppercase tracking-widest font-bold text-outline">{t.about.emailLabel}</div>
+                <div className="font-medium text-secondary">{profileData.email}</div>
+              </div>
+
+              <div className="space-y-2">
+                <div className="text-[10px] uppercase tracking-widest font-bold text-outline">{t.about.phoneLabel}</div>
+                <div className="font-medium text-secondary">{profileData.phone}</div>
+              </div>
+
+              <div className="space-y-2">
+                <div className="text-[10px] uppercase tracking-widest font-bold text-outline">
+                  {t.about.languagesLabel}
                 </div>
-                <div className="text-xs uppercase tracking-tighter font-bold text-outline">
-                  {t.about.deployments}
+                <div className="font-medium text-secondary">
+                  {profileData.languages.map((language) => `${language.name} • ${language.level}`).join(", ")}
                 </div>
               </div>
             </div>
+
+            {/* <div className="grid grid-cols-2 gap-8 pt-4">
+              <div>
+                <div className="text-3xl font-black text-secondary-container mb-1">98%</div>
+                <div className="text-xs uppercase tracking-tighter font-bold text-outline">{t.about.modelAccuracy}</div>
+              </div>
+              <div>
+                <div className="text-3xl font-black text-primary-container mb-1">12+</div>
+                <div className="text-xs uppercase tracking-tighter font-bold text-outline">{t.about.deployments}</div>
+              </div>
+            </div> */}
           </motion.div>
 
           <motion.div
@@ -67,7 +87,7 @@ export function AboutSection() {
                 alt="Abstract 3D fluid motion graphics in deep blue and iridescent cyan lighting representing flowing data and artificial intelligence"
                 className="w-full h-full object-cover opacity-80 dark:opacity-60 group-hover:scale-105 transition-transform duration-700"
               />
-              <div className="absolute inset-0 bg-gradient-to-t from-surface to-transparent opacity-80" />
+              <div className="absolute inset-0 bg-linear-to-t from-surface to-transparent opacity-80" />
             </div>
 
             {/* Floating Card */}
@@ -82,12 +102,8 @@ export function AboutSection() {
                   <Cpu className="w-6 h-6 text-white" />
                 </div>
                 <div>
-                  <div className="text-sm font-bold text-on-surface uppercase">
-                    {t.about.neuralCore}
-                  </div>
-                  <div className="text-xs text-secondary-container tracking-widest">
-                    {t.about.activeSession}
-                  </div>
+                  <div className="text-sm font-bold text-on-surface uppercase">{t.about.neuralCore}</div>
+                  <div className="text-xs text-secondary-container tracking-widest">{t.about.activeSession}</div>
                 </div>
               </div>
             </motion.div>
@@ -95,5 +111,5 @@ export function AboutSection() {
         </div>
       </div>
     </section>
-  )
+  );
 }

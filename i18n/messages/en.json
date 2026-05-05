@@ -3,8 +3,8 @@
     "about": "About",
     "projects": "Projects",
     "techStack": "Tech Stack",
-    "contact": "Contact",
-    "hireMe": "Hire Me"
+    "hireMe": "Hire Me",
+    "trajectory": "Trajectory"
   },
   "hero": {
     "badge": "Intelligence Architect & Senior Developer",
@@ -17,8 +17,12 @@
   },
   "about": {
     "badge": "Philosophy",
-    "title": "The Art of Latent Spaces.",
-    "description": "I don't just write code; I engineer systems that think. My approach bridges the gap between raw machine learning capability and intuitive human interaction. Every project is a curated exploration into how AI can amplify human creativity.",
+    "title": "Frontend Development with a Focus on Quality",
+    "description": "I focus on building responsive and maintainable web applications using React and Next.js, while ensuring quality through both manual and automated testing. My approach combines frontend development with QA practices to deliver reliable, user-focused solutions. I work closely with teams to translate requirements into clean, efficient code and continuously improve product quality through testing, debugging, and iteration.",
+    "locationLabel": "Location",
+    "emailLabel": "Email",
+    "phoneLabel": "Phone",
+    "languagesLabel": "Languages",
     "modelAccuracy": "Model Accuracy",
     "deployments": "Deployments",
     "neuralCore": "Neural Core",
@@ -27,20 +31,34 @@
   "projects": {
     "badge": "Portfolio",
     "title": "Selected Projects",
-    "browseArchive": "Browse Full Archive",
+    "browseArchive": "View Full Repository",
     "explore": "Explore",
     "items": {
-      "predictive": {
-        "title": "Predictive Analytics Engine",
-        "description": "Real-time market sentiment analysis using multi-layered transformer models."
+      "mkHavana": {
+        "title": "MK Havana",
+        "description": "E-commerce application built with React for a perfume store. Features a responsive UI, optimized navigation, and a focus on user experience. Fully developed independently, from design to implementation.",
+        "technologies": ["React", "JavaScript"],
+        "repository": "https://github.com/cocorivero/mk-havana",
+        "demo": "https://mk-havana.vercel.app/",
+        "status": "Completed",
+        "type": "Personal"
       },
-      "generative": {
-        "title": "Generative UI Framework",
-        "description": "Adaptive design system that evolves based on user interaction patterns and preferences."
+      "vrplotLib": {
+        "title": "VRPlot Lib",
+        "description": "Python library for visualizing solutions to Vehicle Routing Problems (VRP). Provides 2D plotting and spatial visualization tools to improve analysis of optimization results.",
+        "technologies": ["Python", "Matplotlib"],
+        "repository": "https://github.com/cocorivero/vrplot-lib",
+        "status": "Completed",
+        "type": "Academic"
       },
-      "vector": {
-        "title": "Vector Search Infrastructure",
-        "description": "Ultra-low latency vector database for semantic search at enterprise scale."
+      "flLaminanteFloor": {
+        "title": "FL Laminante Floor",
+        "description": "Portfolio-style website built with React for an independent handyman, showcasing projects, services, and contact information. Focused on responsive design and usability.",
+        "technologies": ["React", "JavaScript", "CSS"],
+        "repository": "https://github.com/cocorivero/fl-laminante-floor",
+        "demo": "https://fllaminantefloor.vercel.app",
+        "status": "In Progress",
+        "type": "Personal"
       }
     }
   },
@@ -48,6 +66,8 @@
     "title": "Technological Core",
     "subtitle": "The foundation of my intelligent architecture",
     "frontend": "Frontend",
+    "backend": "Backend",
+    "tools": "Tools",
     "aiTools": "AI Tools",
     "deployment": "Deployment",
     "items": {
@@ -66,15 +86,15 @@
     "title": "Execution Cycle",
     "design": {
       "title": "Design (Stitch)",
-      "description": "Crafting high-fidelity neural interface blueprints."
+      "description": "UI and user experience design."
     },
     "dev": {
-      "title": "Dev (Antigravity)",
-      "description": "Engineered for vertical scale and zero-latency execution."
+      "title": "Development (v0 by Vercel)",
+      "description": "Building interfaces with AI assistance."
     },
     "refine": {
-      "title": "Refine (Claude Code)",
-      "description": "Continuous optimization through intelligent peer review."
+      "title": "Refine (VSCode + Copilot)",
+      "description": "Improving and optimizing code."
     }
   },
   "buildWithAI": {
@@ -105,18 +125,18 @@
     }
   },
   "contact": {
-    "title": "Let's Connect.",
-    "description": "Currently open to research collaborations and senior-level architectural opportunities.",
+    "title": "Let's Connect",
+    "description": "Currently open to Frontend Developer and QA opportunities, as well as collaborating on projects where I can continue growing professionally.",
     "nameLabel": "Full Name",
-    "namePlaceholder": "John Doe",
+    "namePlaceholder": "John Smith",
     "emailLabel": "Email Address",
-    "emailPlaceholder": "hello@curator.ai",
+    "emailPlaceholder": "hello@gmail.com",
     "messageLabel": "Your Message",
     "messagePlaceholder": "Briefly describe your project or inquiry...",
     "button": "Initialize Contact"
   },
   "footer": {
-    "copyright": "© 2024 The Editorial Developer Portfolio. Built with AI."
+    "copyright": "© {year} Andy Rivero Martin. Crafted with code & AI."
   },
   "theme": {
     "light": "Light",

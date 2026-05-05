@@ -4,35 +4,23 @@ import { motion } from "framer-motion"
 import { useInView } from "framer-motion"
 import { useRef } from "react"
 import { useLocale } from "@/i18n/locale-context"
+import { profile } from "@/content/profile"
 
 export function TrajectorySection() {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: "-100px" })
-  const { t } = useLocale()
+  const { locale, t } = useLocale()
+  const profileData = profile[locale]
 
-  const timeline = [
-    {
-      period: t.trajectory.items.principal.period,
-      title: t.trajectory.items.principal.title,
-      description: t.trajectory.items.principal.description,
-      active: true,
-    },
-    {
-      period: t.trajectory.items.senior.period,
-      title: t.trajectory.items.senior.title,
-      description: t.trajectory.items.senior.description,
-      active: false,
-    },
-    {
-      period: t.trajectory.items.designer.period,
-      title: t.trajectory.items.designer.title,
-      description: t.trajectory.items.designer.description,
-      active: false,
-    },
-  ]
+  const timeline = profileData.experience.map((item, index) => ({
+    period: `${item.startDate} — ${item.endDate}`,
+    title: `${item.role} @ ${item.company}`,
+    description: item.highlights.join(" "),
+    active: item.endDate.toLowerCase().includes("present") || item.endDate.toLowerCase().includes("presente"),
+  }))
 
   return (
-    <section className="py-32 bg-surface-container-lowest" ref={ref}>
+    <section className="py-32 bg-surface-container-lowest" id="trajectory" ref={ref}>
       <div className="max-w-3xl mx-auto px-8">
         <motion.h2
           initial={{ opacity: 0, y: 30 }}
@@ -54,7 +42,7 @@ export function TrajectorySection() {
             >
               {/* Timeline Dot */}
               <div
-                className={`absolute top-0 left-[-6px] w-3 h-3 rounded-full ${
+                className={`absolute top-0 -left-1.5 w-3 h-3 rounded-full ${
                   item.active
                     ? "bg-primary-container shadow-[0_0_15px_rgba(0,102,255,0.8)]"
                     : "bg-outline-variant/50"

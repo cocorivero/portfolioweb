@@ -1,11 +1,13 @@
-"use client"
+"use client";
 
-import { motion } from "framer-motion"
-import { ArrowRight } from "lucide-react"
-import { useLocale } from "@/i18n/locale-context"
+import { motion } from "framer-motion";
+import { ArrowRight } from "lucide-react";
+import { useLocale } from "@/i18n/locale-context";
+import { profile } from "@/content/profile";
 
 export function HeroSection() {
-  const { t } = useLocale()
+  const { locale, t } = useLocale();
+  const profileData = profile[locale];
 
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
@@ -21,7 +23,7 @@ export function HeroSection() {
           transition={{ duration: 0.6 }}
           className="font-label text-secondary-container dark:text-secondary tracking-[0.3em] uppercase text-xs mb-6 font-semibold"
         >
-          {t.hero.badge}
+          {/* {t.hero.badge} */}
         </motion.p>
 
         <motion.h1
@@ -30,18 +32,18 @@ export function HeroSection() {
           transition={{ duration: 0.6, delay: 0.1 }}
           className="font-headline text-5xl md:text-7xl lg:text-8xl font-black tracking-tighter text-on-surface leading-tight mb-8"
         >
-          {t.hero.title1} <span className="text-primary-container">{t.hero.titleHighlight}</span>
-          <br />
-          {t.hero.title2}
+          {/* {profileData.name} */}
+          {/* <br /> */}
+          <span className="text-primary-container">{profileData.title}</span>
         </motion.h1>
 
         <motion.p
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.6, delay: 0.2 }}
-          className="max-w-2xl mx-auto text-on-surface-variant text-lg md:text-xl font-light leading-relaxed mb-12"
+          className="max-w-2xl mx-auto text-justify text-on-surface-variant text-lg md:text-xl font-light leading-relaxed mb-12"
         >
-          {t.hero.description}
+          {profileData.summary}
         </motion.p>
 
         <motion.div
@@ -52,6 +54,11 @@ export function HeroSection() {
         >
           <a
             href="#projects"
+            onClick={(e) => {
+              e.preventDefault();
+              const id = "projects";
+              document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+            }}
             className="px-8 py-4 bg-primary-container text-white font-bold rounded hover:opacity-90 transition-all flex items-center gap-2 group"
           >
             {t.hero.viewProjects}
@@ -59,6 +66,11 @@ export function HeroSection() {
           </a>
           <a
             href="#tech"
+            onClick={(e) => {
+              e.preventDefault();
+              const id = "tech";
+              document.getElementById(id)?.scrollIntoView({ behavior: "smooth" });
+            }}
             className="px-8 py-4 glass-card border border-outline-variant/20 text-on-surface font-medium rounded hover:bg-surface-container-high/30 transition-all"
           >
             {t.hero.techSpecs}
@@ -67,7 +79,7 @@ export function HeroSection() {
       </div>
 
       {/* Scroll Indicator */}
-      <motion.div
+      {/* <motion.div
         initial={{ opacity: 0 }}
         animate={{ opacity: 1 }}
         transition={{ delay: 1, duration: 1 }}
@@ -80,7 +92,7 @@ export function HeroSection() {
         >
           <div className="w-1 h-2 bg-primary-container rounded-full" />
         </motion.div>
-      </motion.div>
+      </motion.div> */}
     </section>
-  )
+  );
 }

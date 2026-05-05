@@ -1,15 +1,15 @@
-"use client"
+"use client";
 
-import { motion } from "framer-motion"
-import { useInView } from "framer-motion"
-import { useRef } from "react"
-import { Brush, Terminal, Zap } from "lucide-react"
-import { useLocale } from "@/i18n/locale-context"
+import { motion } from "framer-motion";
+import { useInView } from "framer-motion";
+import { useRef } from "react";
+import { Brush, Terminal, Zap } from "lucide-react";
+import { useLocale } from "@/i18n/locale-context";
 
 export function ExecutionCycleSection() {
-  const ref = useRef(null)
-  const isInView = useInView(ref, { once: true, margin: "-100px" })
-  const { t } = useLocale()
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: "-100px" });
+  const { t } = useLocale();
 
   const steps = [
     {
@@ -39,7 +39,7 @@ export function ExecutionCycleSection() {
       borderColor: "border-tertiary/20",
       iconColor: "text-surface",
     },
-  ]
+  ];
 
   return (
     <section className="py-32 overflow-hidden" ref={ref}>
@@ -50,14 +50,15 @@ export function ExecutionCycleSection() {
           transition={{ duration: 0.6 }}
           className="mb-20"
         >
-          <h2 className="font-headline text-5xl font-black text-on-surface">
-            {t.execution.title}
-          </h2>
+          <h2 className="font-headline text-5xl font-black text-on-surface">{t.execution.title}</h2>
         </motion.div>
 
         <div className="relative flex flex-col md:flex-row items-center justify-between gap-12">
           {/* Connecting Line */}
-          <div className="absolute top-1/2 left-0 w-full h-[1px] bg-gradient-to-r from-primary-container/0 via-primary-container/30 to-primary-container/0 hidden md:block" />
+          <div className="absolute top-1/2 left-0 w-full h-px hidden md:block">
+            <div className="w-full h-px bg-linear-to-r from-transparent via-primary to-transparent opacity-40" />
+            <div className="w-full h-px bg-primary blur-sm opacity-20 absolute top-0 left-0" />
+          </div>
 
           {steps.map((step, index) => (
             <motion.div
@@ -73,17 +74,13 @@ export function ExecutionCycleSection() {
                 <step.icon className={`w-7 h-7 ${step.iconColor}`} />
               </div>
 
-              <h4 className="font-headline text-xl font-bold text-on-surface mb-2">
-                {step.title}
-              </h4>
+              <h4 className="font-headline text-xl font-bold text-on-surface mb-2">{step.title}</h4>
 
-              <p className="text-on-surface-variant text-sm font-light">
-                {step.description}
-              </p>
+              <p className="text-on-surface-variant text-sm font-light">{step.description}</p>
             </motion.div>
           ))}
         </div>
       </div>
     </section>
-  )
+  );
 }
