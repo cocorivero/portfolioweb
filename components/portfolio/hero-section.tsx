@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { ArrowRight } from "lucide-react";
 import { useLocale } from "@/i18n/locale-context";
 import { profile } from "@/content/profile";
+import { HeroBackground } from "./hero-background";
 
 export function HeroSection() {
   const { locale, t } = useLocale();
@@ -11,10 +12,19 @@ export function HeroSection() {
 
   return (
     <section className="relative min-h-screen flex items-center justify-center pt-20 overflow-hidden">
+      <HeroBackground />
       {/* Background Effects */}
-      <div className="absolute inset-0 hero-gradient" />
-      <div className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary-container/10 rounded-full blur-[120px]" />
-      <div className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-secondary-container/10 rounded-full blur-[100px]" />
+      <div className="absolute inset-0 hero-gradient opacity-90" />
+      <motion.div
+        animate={{ y: [0, -18, 0], x: [0, 12, 0] }}
+        transition={{ duration: 16, repeat: Infinity, ease: "easeInOut" }}
+        className="absolute top-1/4 left-1/4 w-96 h-96 bg-primary-container/10 rounded-full blur-[120px]"
+      />
+      <motion.div
+        animate={{ y: [0, 14, 0], x: [0, -10, 0] }}
+        transition={{ duration: 14, repeat: Infinity, ease: "easeInOut" }}
+        className="absolute bottom-1/4 right-1/4 w-64 h-64 bg-secondary-container/10 rounded-full blur-[100px]"
+      />
 
       <div className="relative z-10 max-w-7xl mx-auto px-8 text-center">
         <motion.p
