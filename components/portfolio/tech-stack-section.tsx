@@ -5,35 +5,42 @@ import { useInView } from "framer-motion"
 import { useRef } from "react"
 import { Layers, Brain, Cloud } from "lucide-react"
 import { useLocale } from "@/i18n/locale-context"
+import { profile } from "@/content/profile"
 
 export function TechStackSection() {
   const ref = useRef(null)
   const isInView = useInView(ref, { once: true, margin: "-100px" })
-  const { t } = useLocale()
+  const { locale, t } = useLocale()
+  const profileData = profile[locale]
 
-  const techStack = {
-    frontend: {
+  const techStack = [
+    {
       icon: Layers,
       title: t.techStack.frontend,
       color: "text-primary-container",
-      items: [t.techStack.items.react, t.techStack.items.tailwind, t.techStack.items.framer],
+      items: [...profileData.skills.webTechnologies, ...profileData.skills.frontendFrameworks],
       hoverColor: "hover:bg-primary-container/5",
     },
-    aiTools: {
+    {
       icon: Brain,
-      title: t.techStack.aiTools,
+      title: t.techStack.backend,
       color: "text-secondary-container",
-      items: [t.techStack.items.stitch, t.techStack.items.antigravity, t.techStack.items.claude],
+      items: [...profileData.skills.backendFrameworks, ...profileData.skills.programmingLanguages],
       hoverColor: "hover:bg-secondary-container/5",
     },
-    deployment: {
+    {
       icon: Cloud,
-      title: t.techStack.deployment,
+      title: t.techStack.tools,
       color: "text-tertiary",
-      items: [t.techStack.items.vercel, t.techStack.items.supabase, t.techStack.items.github],
+      items: [
+        ...profileData.skills.testingTools,
+        ...profileData.skills.versionControl,
+        ...profileData.skills.projectManagement,
+        ...profileData.skills.dataVisualization,
+      ],
       hoverColor: "hover:bg-tertiary/5",
     },
-  }
+  ]
 
   return (
     <section className="py-32 bg-surface-container-low" id="tech" ref={ref}>

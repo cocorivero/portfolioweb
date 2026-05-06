@@ -25,7 +25,7 @@ export function ContactSection() {
   return (
     <section className="py-32 relative" id="contact" ref={ref}>
       {/* Background Glow */}
-      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-[800px] h-[300px] bg-primary-container/5 blur-[150px]" />
+      <div className="absolute top-0 left-1/2 -translate-x-1/2 w-800px h-300px bg-primary-container/5 blur-[150px]" />
 
       <div className="max-w-3xl mx-auto px-8 text-center relative z-10">
         <motion.h2

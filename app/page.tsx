@@ -1,3 +1,5 @@
+"use client";
+
 import { Navigation } from "@/components/portfolio/navigation"
 import { HeroSection } from "@/components/portfolio/hero-section"
 import { AboutSection } from "@/components/portfolio/about-section"
@@ -8,10 +10,20 @@ import { BuildWithAISection } from "@/components/portfolio/build-with-ai-section
 import { TrajectorySection } from "@/components/portfolio/trajectory-section"
 import { ContactSection } from "@/components/portfolio/contact-section"
 import { Footer } from "@/components/portfolio/footer"
+import { motion } from "framer-motion";
+import { useLocale } from "@/i18n/locale-context";
 
 export default function PortfolioPage() {
+  const { locale } = useLocale();
+
   return (
-    <main className="min-h-screen bg-surface">
+    <motion.main
+      key={locale}
+      initial={{ opacity: 0, y: 10 }}
+      animate={{ opacity: 1, y: 0 }}
+      transition={{ duration: 0.25 }}
+      className="min-h-screen bg-surface"
+    >
       <Navigation />
       <HeroSection />
       <AboutSection />
@@ -22,6 +34,6 @@ export default function PortfolioPage() {
       <TrajectorySection />
       <ContactSection />
       <Footer />
-    </main>
-  )
+    </motion.main>
+  );
 }

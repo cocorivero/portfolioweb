@@ -13,14 +13,17 @@ import { ThemeProvider } from '@/components/providers/theme-provider'
 import { LocaleProvider } from '@/i18n/locale-context'
 
 export const metadata: Metadata = {
-  title: 'CURATOR | AI Developer Portfolio',
+  title: ' Developer Portfolio',
   description: 'Building the Future with AI - Curating neural architectures and high-performance interfaces to define the next generation of digital experiences.',
   keywords: ['AI Developer', 'Portfolio', 'Machine Learning', 'Web Development', 'React', 'Next.js'],
-  authors: [{ name: 'CURATOR' }],
+  authors: [{ name: 'COCO' }],
   openGraph: {
-    title: 'CURATOR | AI Developer Portfolio',
+    title: 'Developer Portfolio',
     description: 'Building the Future with AI - Intelligence Architect & Senior Developer',
     type: 'website',
+  },
+  icons: {
+    icon: '/favicon.ico',
   },
 }
 
